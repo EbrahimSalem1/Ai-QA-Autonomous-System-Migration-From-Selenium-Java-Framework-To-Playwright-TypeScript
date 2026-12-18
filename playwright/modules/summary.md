@@ -4,12 +4,12 @@ Target: `http://localhost:8080`
 
 | Module | Jira | Passed | Failed | Skipped | Time |
 |---|---|---|---|---|---|
-| ✅ Checkout | [IB-20](https://ebrasalem93.atlassian.net/browse/IB-20) | 4 | 0 | 0 | 19.9s |
-| ✅ Customer login and logout | [IB-14](https://ebrasalem93.atlassian.net/browse/IB-14) | 4 | 0 | 0 | 13.6s |
-| ✅ Product compare | [IB-19](https://ebrasalem93.atlassian.net/browse/IB-19) | 4 | 0 | 0 | 13.2s |
-| ✅ Product details page | [IB-16](https://ebrasalem93.atlassian.net/browse/IB-16) | 3 | 0 | 0 | 6.2s |
-| ✅ Customer registration | [IB-13](https://ebrasalem93.atlassian.net/browse/IB-13) | 4 | 0 | 0 | 7.8s |
-| ✅ Product search | [IB-15](https://ebrasalem93.atlassian.net/browse/IB-15) | 3 | 0 | 0 | 3.5s |
-| ✅ Shopping cart | [IB-17](https://ebrasalem93.atlassian.net/browse/IB-17) | 4 | 0 | 0 | 9.0s |
-| ✅ Wish list | [IB-18](https://ebrasalem93.atlassian.net/browse/IB-18) | 3 | 0 | 0 | 9.6s |
-| **Total** | | **29** | **0** | **0** | 82.8s |
+| ✅ Checkout | [IB-20](https://ebrasalem93.atlassian.net/browse/IB-20) | 4 | 0 | 0 | 22.2s |
+| ✅ Customer login and logout | [IB-14](https://ebrasalem93.atlassian.net/browse/IB-14) | 4 | 0 | 0 | 14.1s |
+| ✅ Product compare | [IB-19](https://ebrasalem93.atlassian.net/browse/IB-19) | 4 | 0 | 0 | 13.1s |
+| ✅ Product details page | [IB-16](https://ebrasalem93.atlassian.net/browse/IB-16) | 3 | 0 | 0 | 7.0s |
+| ✅ Customer registration | [IB-13](https://ebrasalem93.atlassian.net/browse/IB-13) | 4 | 0 | 0 | 7.9s |
+| ✅ Product search | [IB-15](https://ebrasalem93.atlassian.net/browse/IB-15) | 3 | 0 | 0 | 4.3s |
+| ✅ Shopping cart | [IB-17](https://ebrasalem93.atlassian.net/browse/IB-17) | 4 | 0 | 0 | 9.5s |
+| ✅ Wish list | [IB-18](https://ebrasalem93.atlassian.net/browse/IB-18) | 3 | 0 | 0 | 9.7s |
+| **Total** | | **29** | **0** | **0** | 87.9s |
