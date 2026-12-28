@@ -16,7 +16,7 @@
             "name": "I open the checkout page",
             "result": {
               "status": "passed",
-              "duration": 568000000
+              "duration": 551000000
             }
           },
           {
@@ -26,7 +26,7 @@
             "name": "the page heading is \"Shopping Cart\"",
             "result": {
               "status": "passed",
-              "duration": 98000000
+              "duration": 111000000
             }
           },
           {
@@ -36,7 +36,7 @@
             "name": "I see the message \"Your shopping cart is empty!\"",
             "result": {
               "status": "passed",
-              "duration": 59000000
+              "duration": 55000000
             }
           }
         ],
@@ -66,7 +66,7 @@
             "name": "I have added \"iPhone\" to the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 2428000000
+              "duration": 2162000000
             }
           },
           {
@@ -76,7 +76,7 @@
             "name": "I proceed to checkout",
             "result": {
               "status": "passed",
-              "duration": 1258000000
+              "duration": 1298000000
             }
           },
           {
@@ -86,7 +86,7 @@
             "name": "I check out as a guest with valid personal details and address",
             "result": {
               "status": "passed",
-              "duration": 1244000000
+              "duration": 1182000000
             }
           },
           {
@@ -96,7 +96,7 @@
             "name": "I choose the shipping method \"Flat Shipping Rate\"",
             "result": {
               "status": "passed",
-              "duration": 592000000
+              "duration": 581000000
             }
           },
           {
@@ -106,7 +106,7 @@
             "name": "I choose the payment method \"Cash On Delivery\"",
             "result": {
               "status": "passed",
-              "duration": 552000000
+              "duration": 434000000
             }
           },
           {
@@ -116,7 +116,7 @@
             "name": "the order cannot be confirmed",
             "result": {
               "status": "passed",
-              "duration": 39000000
+              "duration": 24000000
             }
           },
           {
@@ -126,7 +126,7 @@
             "name": "I agree to the terms and conditions",
             "result": {
               "status": "passed",
-              "duration": 123000000
+              "duration": 85000000
             }
           },
           {
@@ -136,7 +136,7 @@
             "name": "the order can be confirmed",
             "result": {
               "status": "passed",
-              "duration": 141000000
+              "duration": 137000000
             }
           }
         ],
@@ -166,7 +166,7 @@
             "name": "I have added \"iPhone\" to the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 2516000000
+              "duration": 2326000000
             }
           },
           {
@@ -176,7 +176,7 @@
             "name": "I proceed to checkout",
             "result": {
               "status": "passed",
-              "duration": 1122000000
+              "duration": 1076000000
             }
           },
           {
@@ -186,7 +186,7 @@
             "name": "I check out as a guest with valid personal details and address",
             "result": {
               "status": "passed",
-              "duration": 1302000000
+              "duration": 1275000000
             }
           },
           {
@@ -196,7 +196,7 @@
             "name": "I choose the shipping method \"Flat Shipping Rate\"",
             "result": {
               "status": "passed",
-              "duration": 556000000
+              "duration": 530000000
             }
           },
           {
@@ -206,7 +206,7 @@
             "name": "I agree to the terms and conditions",
             "result": {
               "status": "passed",
-              "duration": 167000000
+              "duration": 94000000
             }
           },
           {
@@ -216,7 +216,7 @@
             "name": "I choose the payment method \"Cash On Delivery\"",
             "result": {
               "status": "passed",
-              "duration": 648000000
+              "duration": 522000000
             }
           },
           {
@@ -226,7 +226,7 @@
             "name": "I confirm the order",
             "result": {
               "status": "passed",
-              "duration": 103000000
+              "duration": 146000000
             }
           },
           {
@@ -236,7 +236,7 @@
             "name": "the page heading is \"Your order has been placed!\"",
             "result": {
               "status": "passed",
-              "duration": 395000000
+              "duration": 307000000
             }
           }
         ],
@@ -294,7 +294,7 @@
             "name": "I am a registered customer",
             "result": {
               "status": "passed",
-              "duration": 2075000000
+              "duration": 2078000000
             }
           },
           {
@@ -304,7 +304,7 @@
             "name": "I am on the Account Login page",
             "result": {
               "status": "passed",
-              "duration": 365000000
+              "duration": 344000000
             }
           },
           {
@@ -314,7 +314,7 @@
             "name": "I log in with my e-mail and password",
             "result": {
               "status": "passed",
-              "duration": 275000000
+              "duration": 240000000
             }
           },
           {
@@ -324,7 +324,7 @@
             "name": "the page heading is \"My Account\"",
             "result": {
               "status": "passed",
-              "duration": 589000000
+              "duration": 565000000
             }
           }
         ],
@@ -358,7 +358,7 @@
             "name": "I am on the Account Login page",
             "result": {
               "status": "passed",
-              "duration": 472000000
+              "duration": 321000000
             }
           },
           {
@@ -368,7 +368,7 @@
             "name": "I log in with an unregistered e-mail",
             "result": {
               "status": "passed",
-              "duration": 267000000
+              "duration": 178000000
             }
           },
           {
@@ -378,7 +378,7 @@
             "name": "I see the warning \"Warning: No match for E-Mail Address and/or Password.\"",
             "result": {
               "status": "passed",
-              "duration": 86000000
+              "duration": 55000000
             }
           }
         ],
@@ -408,7 +408,7 @@
             "name": "I am a registered customer",
             "result": {
               "status": "passed",
-              "duration": 2655000000
+              "duration": 2268000000
             }
           },
           {
@@ -418,7 +418,7 @@
             "name": "I am on the Account Login page",
             "result": {
               "status": "passed",
-              "duration": 368000000
+              "duration": 454000000
             }
           },
           {
@@ -428,7 +428,7 @@
             "name": "I log in with my e-mail and the password \"WrongPass#123\"",
             "result": {
               "status": "passed",
-              "duration": 240000000
+              "duration": 346000000
             }
           },
           {
@@ -438,7 +438,7 @@
             "name": "I see the warning \"Warning: No match for E-Mail Address and/or Password.\"",
             "result": {
               "status": "passed",
-              "duration": 85000000
+              "duration": 222000000
             }
           }
         ],
@@ -468,7 +468,7 @@
             "name": "I am a registered customer",
             "result": {
               "status": "passed",
-              "duration": 1825000000
+              "duration": 2255000000
             }
           },
           {
@@ -478,7 +478,7 @@
             "name": "I am on the Account Login page",
             "result": {
               "status": "passed",
-              "duration": 292000000
+              "duration": 369000000
             }
           },
           {
@@ -488,7 +488,7 @@
             "name": "I log in with my e-mail and password",
             "result": {
               "status": "passed",
-              "duration": 257000000
+              "duration": 315000000
             }
           },
           {
@@ -498,7 +498,7 @@
             "name": "I log out",
             "result": {
               "status": "passed",
-              "duration": 954000000
+              "duration": 836000000
             }
           },
           {
@@ -508,7 +508,7 @@
             "name": "the page heading is \"Account Logout\"",
             "result": {
               "status": "passed",
-              "duration": 127000000
+              "duration": 94000000
             }
           }
         ],
@@ -558,7 +558,7 @@
             "name": "I am on the product page of \"iPhone\"",
             "result": {
               "status": "passed",
-              "duration": 1582000000
+              "duration": 1504000000
             }
           },
           {
@@ -568,7 +568,7 @@
             "name": "I add the product to the comparison",
             "result": {
               "status": "passed",
-              "duration": 88000000
+              "duration": 105000000
             }
           },
           {
@@ -578,7 +578,7 @@
             "name": "I see the success message \"Success: You have added iPhone to your product comparison!\"",
             "result": {
               "status": "passed",
-              "duration": 53000000
+              "duration": 60000000
             }
           }
         ],
@@ -612,7 +612,7 @@
             "name": "I open the product comparison page",
             "result": {
               "status": "passed",
-              "duration": 498000000
+              "duration": 452000000
             }
           },
           {
@@ -622,7 +622,7 @@
             "name": "I see the message \"You have not chosen any products to compare.\"",
             "result": {
               "status": "passed",
-              "duration": 37000000
+              "duration": 57000000
             }
           }
         ],
@@ -667,7 +667,7 @@
             "name": "I have added the following products to the comparison:",
             "result": {
               "status": "passed",
-              "duration": 4137000000
+              "duration": 3643000000
             }
           },
           {
@@ -677,7 +677,7 @@
             "name": "I open the product comparison page",
             "result": {
               "status": "passed",
-              "duration": 560000000
+              "duration": 394000000
             }
           },
           {
@@ -702,7 +702,7 @@
             "name": "the product comparison contains:",
             "result": {
               "status": "passed",
-              "duration": 52000000
+              "duration": 71000000
             }
           }
         ],
@@ -747,7 +747,7 @@
             "name": "I have added the following products to the comparison:",
             "result": {
               "status": "passed",
-              "duration": 3684000000
+              "duration": 3366000000
             }
           },
           {
@@ -757,7 +757,7 @@
             "name": "I open the product comparison page",
             "result": {
               "status": "passed",
-              "duration": 444000000
+              "duration": 354000000
             }
           },
           {
@@ -767,7 +767,7 @@
             "name": "I remove \"iPhone\" from the comparison",
             "result": {
               "status": "passed",
-              "duration": 515000000
+              "duration": 380000000
             }
           },
           {
@@ -777,7 +777,7 @@
             "name": "I see the success message \"Success: You have modified your product comparison!\"",
             "result": {
               "status": "passed",
-              "duration": 148000000
+              "duration": 116000000
             }
           },
           {
@@ -797,7 +797,7 @@
             "name": "the product comparison contains:",
             "result": {
               "status": "passed",
-              "duration": 36000000
+              "duration": 25000000
             }
           },
           {
@@ -807,7 +807,7 @@
             "name": "the product comparison does not contain \"iPhone\"",
             "result": {
               "status": "passed",
-              "duration": 26000000
+              "duration": 20000000
             }
           }
         ],
@@ -857,7 +857,7 @@
             "name": "I am on the home page",
             "result": {
               "status": "passed",
-              "duration": 505000000
+              "duration": 454000000
             }
           },
           {
@@ -867,7 +867,7 @@
             "name": "I search for \"MacBook\"",
             "result": {
               "status": "passed",
-              "duration": 473000000
+              "duration": 369000000
             }
           },
           {
@@ -877,7 +877,7 @@
             "name": "I open the product \"MacBook\"",
             "result": {
               "status": "passed",
-              "duration": 793000000
+              "duration": 625000000
             }
           },
           {
@@ -887,7 +887,7 @@
             "name": "the product heading is \"MacBook\"",
             "result": {
               "status": "passed",
-              "duration": 40000000
+              "duration": 36000000
             }
           },
           {
@@ -897,7 +897,7 @@
             "name": "the product price is displayed",
             "result": {
               "status": "passed",
-              "duration": 32000000
+              "duration": 38000000
             }
           },
           {
@@ -907,7 +907,7 @@
             "name": "the quantity field and the Add to Cart button are displayed",
             "result": {
               "status": "passed",
-              "duration": 60000000
+              "duration": 33000000
             }
           },
           {
@@ -917,7 +917,7 @@
             "name": "the product tabs \"Description\" and \"Reviews\" are available",
             "result": {
               "status": "passed",
-              "duration": 29000000
+              "duration": 33000000
             }
           }
         ],
@@ -951,7 +951,7 @@
             "name": "I am on the product page of \"iPhone\"",
             "result": {
               "status": "passed",
-              "duration": 1757000000
+              "duration": 1555000000
             }
           },
           {
@@ -961,7 +961,7 @@
             "name": "I set the quantity to 2 and add the product to the cart",
             "result": {
               "status": "passed",
-              "duration": 136000000
+              "duration": 281000000
             }
           },
           {
@@ -971,7 +971,7 @@
             "name": "I see the success message \"Success: You have added iPhone to your shopping cart!\"",
             "result": {
               "status": "passed",
-              "duration": 49000000
+              "duration": 91000000
             }
           }
         ],
@@ -1001,7 +1001,7 @@
             "name": "I am on the product page of \"iPhone\"",
             "result": {
               "status": "passed",
-              "duration": 1591000000
+              "duration": 1750000000
             }
           },
           {
@@ -1011,7 +1011,7 @@
             "name": "the \"Add to Wish List\" and \"Compare this Product\" buttons are displayed",
             "result": {
               "status": "passed",
-              "duration": 95000000
+              "duration": 50000000
             }
           }
         ],
@@ -1061,7 +1061,7 @@
             "name": "I am on the Register Account page",
             "result": {
               "status": "passed",
-              "duration": 436000000
+              "duration": 377000000
             }
           },
           {
@@ -1071,7 +1071,7 @@
             "name": "I register with valid details and accept the privacy policy",
             "result": {
               "status": "passed",
-              "duration": 609000000
+              "duration": 388000000
             }
           },
           {
@@ -1081,7 +1081,7 @@
             "name": "the page heading is \"Your Account Has Been Created!\"",
             "result": {
               "status": "passed",
-              "duration": 879000000
+              "duration": 545000000
             }
           }
         ],
@@ -1103,56 +1103,6 @@
       },
       {
         "description": "",
-        "id": "customer-registration;registration-requires-accepting-the-privacy-policy",
-        "keyword": "Scenario",
-        "line": 19,
-        "name": "Registration requires accepting the privacy policy",
-        "steps": [
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 20,
-            "name": "I am on the Register Account page",
-            "result": {
-              "status": "passed",
-              "duration": 419000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 21,
-            "name": "I register with valid details without accepting the privacy policy",
-            "result": {
-              "status": "passed",
-              "duration": 347000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 22,
-            "name": "I see the warning \"Warning: You must agree to the Privacy Policy!\"",
-            "result": {
-              "status": "passed",
-              "duration": 97000000
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@registration",
-            "line": 1
-          },
-          {
-            "name": "@IB-13",
-            "line": 1
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
         "id": "customer-registration;mandatory-registration-fields-are-validated",
         "keyword": "Scenario",
         "line": 24,
@@ -1165,7 +1115,7 @@
             "name": "I am on the Register Account page",
             "result": {
               "status": "passed",
-              "duration": 367000000
+              "duration": 473000000
             }
           },
           {
@@ -1175,7 +1125,7 @@
             "name": "I submit the registration form empty",
             "result": {
               "status": "passed",
-              "duration": 211000000
+              "duration": 284000000
             }
           },
           {
@@ -1220,7 +1170,57 @@
             "name": "I see the following registration field errors:",
             "result": {
               "status": "passed",
-              "duration": 216000000
+              "duration": 303000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@registration",
+            "line": 1
+          },
+          {
+            "name": "@IB-13",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "customer-registration;registration-requires-accepting-the-privacy-policy",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "Registration requires accepting the privacy policy",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 20,
+            "name": "I am on the Register Account page",
+            "result": {
+              "status": "passed",
+              "duration": 486000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I register with valid details without accepting the privacy policy",
+            "result": {
+              "status": "passed",
+              "duration": 565000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "I see the warning \"Warning: You must agree to the Privacy Policy!\"",
+            "result": {
+              "status": "passed",
+              "duration": 88000000
             }
           }
         ],
@@ -1250,7 +1250,7 @@
             "name": "a customer account already exists",
             "result": {
               "status": "passed",
-              "duration": 2057000000
+              "duration": 1874000000
             }
           },
           {
@@ -1260,7 +1260,7 @@
             "name": "I am on the Register Account page",
             "result": {
               "status": "passed",
-              "duration": 371000000
+              "duration": 453000000
             }
           },
           {
@@ -1270,7 +1270,7 @@
             "name": "I register again with the same e-mail",
             "result": {
               "status": "passed",
-              "duration": 461000000
+              "duration": 465000000
             }
           },
           {
@@ -1280,7 +1280,7 @@
             "name": "I see the warning \"Warning: E-Mail Address is already registered!\"",
             "result": {
               "status": "passed",
-              "duration": 104000000
+              "duration": 100000000
             }
           }
         ],
@@ -1330,7 +1330,7 @@
             "name": "I am on the home page",
             "result": {
               "status": "passed",
-              "duration": 369000000
+              "duration": 484000000
             }
           },
           {
@@ -1340,7 +1340,7 @@
             "name": "I search for \"iPhone\"",
             "result": {
               "status": "passed",
-              "duration": 465000000
+              "duration": 433000000
             }
           },
           {
@@ -1350,7 +1350,7 @@
             "name": "the search results contain the product \"iPhone\"",
             "result": {
               "status": "passed",
-              "duration": 201000000
+              "duration": 157000000
             }
           }
         ],
@@ -1372,10 +1372,10 @@
       },
       {
         "description": "",
-        "id": "product-search;a-partial-keyword-returns-every-matching-product",
+        "id": "product-search;search-for-a-product-that-does-not-exist",
         "keyword": "Scenario",
-        "line": 15,
-        "name": "A partial keyword returns every matching product",
+        "line": 20,
+        "name": "Search for a product that does not exist",
         "steps": [
           {
             "arguments": [],
@@ -1384,37 +1384,27 @@
             "name": "I am on the home page",
             "result": {
               "status": "passed",
-              "duration": 469000000
+              "duration": 406000000
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 16,
-            "name": "I search for \"mac\"",
+            "line": 21,
+            "name": "I search for \"NoSuchProduct12345\"",
             "result": {
               "status": "passed",
-              "duration": 384000000
+              "duration": 487000000
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 17,
-            "name": "more than one product is found",
+            "line": 22,
+            "name": "I see the message \"There is no product that matches the search criteria.\"",
             "result": {
               "status": "passed",
-              "duration": 222000000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 18,
-            "name": "every product name in the results contains \"mac\"",
-            "result": {
-              "status": "passed",
-              "duration": 165000000
+              "duration": 166000000
             }
           }
         ],
@@ -1432,10 +1422,10 @@
       },
       {
         "description": "",
-        "id": "product-search;search-for-a-product-that-does-not-exist",
+        "id": "product-search;a-partial-keyword-returns-every-matching-product",
         "keyword": "Scenario",
-        "line": 20,
-        "name": "Search for a product that does not exist",
+        "line": 15,
+        "name": "A partial keyword returns every matching product",
         "steps": [
           {
             "arguments": [],
@@ -1444,27 +1434,37 @@
             "name": "I am on the home page",
             "result": {
               "status": "passed",
-              "duration": 437000000
+              "duration": 472000000
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 21,
-            "name": "I search for \"NoSuchProduct12345\"",
+            "line": 16,
+            "name": "I search for \"mac\"",
             "result": {
               "status": "passed",
-              "duration": 398000000
+              "duration": 475000000
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 22,
-            "name": "I see the message \"There is no product that matches the search criteria.\"",
+            "line": 17,
+            "name": "more than one product is found",
             "result": {
               "status": "passed",
-              "duration": 123000000
+              "duration": 187000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "every product name in the results contains \"mac\"",
+            "result": {
+              "status": "passed",
+              "duration": 93000000
             }
           }
         ],
@@ -1514,7 +1514,7 @@
             "name": "I open the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 442000000
+              "duration": 429000000
             }
           },
           {
@@ -1524,7 +1524,7 @@
             "name": "I see the message \"Your shopping cart is empty!\"",
             "result": {
               "status": "passed",
-              "duration": 23000000
+              "duration": 16000000
             }
           }
         ],
@@ -1554,7 +1554,7 @@
             "name": "I have added \"iPhone\" to the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 1989000000
+              "duration": 1748000000
             }
           },
           {
@@ -1564,7 +1564,7 @@
             "name": "I open the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 609000000
+              "duration": 530000000
             }
           },
           {
@@ -1574,7 +1574,7 @@
             "name": "the shopping cart contains \"iPhone\" with quantity 1",
             "result": {
               "status": "passed",
-              "duration": 97000000
+              "duration": 110000000
             }
           }
         ],
@@ -1608,7 +1608,7 @@
             "name": "I have added \"iPhone\" to the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 2023000000
+              "duration": 1913000000
             }
           },
           {
@@ -1618,7 +1618,7 @@
             "name": "I open the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 480000000
+              "duration": 405000000
             }
           },
           {
@@ -1628,7 +1628,7 @@
             "name": "I change the quantity of \"iPhone\" to 3 and update the cart",
             "result": {
               "status": "passed",
-              "duration": 242000000
+              "duration": 193000000
             }
           },
           {
@@ -1638,7 +1638,7 @@
             "name": "I see the success message \"Success: You have modified your shopping cart!\"",
             "result": {
               "status": "passed",
-              "duration": 95000000
+              "duration": 80000000
             }
           },
           {
@@ -1648,7 +1648,7 @@
             "name": "the shopping cart contains \"iPhone\" with quantity 3",
             "result": {
               "status": "passed",
-              "duration": 193000000
+              "duration": 88000000
             }
           }
         ],
@@ -1678,7 +1678,7 @@
             "name": "I have added \"iPhone\" to the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 2062000000
+              "duration": 1927000000
             }
           },
           {
@@ -1688,7 +1688,7 @@
             "name": "I open the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 488000000
+              "duration": 398000000
             }
           },
           {
@@ -1698,7 +1698,7 @@
             "name": "I remove \"iPhone\" from the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 83000000
+              "duration": 122000000
             }
           },
           {
@@ -1708,7 +1708,7 @@
             "name": "I see the message \"Your shopping cart is empty!\"",
             "result": {
               "status": "passed",
-              "duration": 203000000
+              "duration": 304000000
             }
           }
         ],
@@ -1758,7 +1758,7 @@
             "name": "I am not logged in",
             "result": {
               "status": "passed",
-              "duration": 545000000
+              "duration": 438000000
             }
           },
           {
@@ -1768,7 +1768,7 @@
             "name": "I add \"iPhone\" to my wish list",
             "result": {
               "status": "passed",
-              "duration": 1395000000
+              "duration": 1383000000
             }
           },
           {
@@ -1778,7 +1778,7 @@
             "name": "I see the message \"You must login or create an account to save iPhone to your wish list!\"",
             "result": {
               "status": "passed",
-              "duration": 41000000
+              "duration": 35000000
             }
           }
         ],
@@ -1828,7 +1828,7 @@
             "name": "I am logged in",
             "result": {
               "status": "passed",
-              "duration": 929000000
+              "duration": 749000000
             }
           },
           {
@@ -1838,7 +1838,7 @@
             "name": "I add \"MacBook\" to my wish list",
             "result": {
               "status": "passed",
-              "duration": 1332000000
+              "duration": 1412000000
             }
           },
           {
@@ -1848,7 +1848,7 @@
             "name": "I see the success message \"Success: You have added MacBook to your wish list!\"",
             "result": {
               "status": "passed",
-              "duration": 57000000
+              "duration": 32000000
             }
           },
           {
@@ -1858,7 +1858,7 @@
             "name": "my wish list contains \"MacBook\"",
             "result": {
               "status": "passed",
-              "duration": 837000000
+              "duration": 755000000
             }
           }
         ],
@@ -1896,7 +1896,7 @@
             "name": "I am logged in",
             "result": {
               "status": "passed",
-              "duration": 751000000
+              "duration": 939000000
             }
           },
           {
@@ -1906,7 +1906,7 @@
             "name": "\"HTC Touch HD\" is in my wish list",
             "result": {
               "status": "passed",
-              "duration": 2477000000
+              "duration": 2091000000
             }
           },
           {
@@ -1916,7 +1916,7 @@
             "name": "I remove \"HTC Touch HD\" from my wish list",
             "result": {
               "status": "passed",
-              "duration": 352000000
+              "duration": 395000000
             }
           },
           {
@@ -1926,7 +1926,7 @@
             "name": "my wish list does not contain \"HTC Touch HD\"",
             "result": {
               "status": "passed",
-              "duration": 282000000
+              "duration": 285000000
             }
           }
         ],
@@ -1980,7 +1980,7 @@
             "name": "I am logged in",
             "result": {
               "status": "passed",
-              "duration": 973000000
+              "duration": 935000000
             }
           },
           {
@@ -1990,7 +1990,7 @@
             "name": "I have added \"MacBook\" to the shopping cart",
             "result": {
               "status": "passed",
-              "duration": 1440000000
+              "duration": 1409000000
             }
           },
           {
@@ -2000,7 +2000,7 @@
             "name": "I proceed to checkout",
             "result": {
               "status": "passed",
-              "duration": 582000000
+              "duration": 589000000
             }
           },
           {
@@ -2010,7 +2010,7 @@
             "name": "the page heading is \"Checkout\"",
             "result": {
               "status": "passed",
-              "duration": 96000000
+              "duration": 101000000
             }
           },
           {
@@ -2020,7 +2020,7 @@
             "name": "the guest checkout option is not offered",
             "result": {
               "status": "passed",
-              "duration": 36000000
+              "duration": 22000000
             }
           }
         ],
