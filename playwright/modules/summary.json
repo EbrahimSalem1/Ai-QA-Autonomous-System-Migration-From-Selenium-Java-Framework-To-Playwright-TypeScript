@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T08:26:46.528Z",
+  "generatedAt": "2026-12-30T08:01:35.947Z",
   "target": "http://localhost:8080",
-  "runUrl": "https://github.com/EbrahimSalem1/Ai-QA-Autonomous-System-Migration-From-Selenium-Java-Framework-To-Playwright-TypeScript/actions/runs/52481126345",
+  "runUrl": "https://github.com/EbrahimSalem1/Ai-QA-Autonomous-System-Migration-From-Selenium-Java-Framework-To-Playwright-TypeScript/actions/runs/52707471777",
   "totals": {
     "passed": 29,
     "failed": 0,
     "skipped": 0,
     "scenarios": 29,
-    "durationMs": 66599
+    "durationMs": 68354
   },
   "modules": [
     {
@@ -18,12 +18,21 @@
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 14699,
+      "durationMs": 15294,
       "scenarios": [
         {
           "name": "Checkout with an empty cart returns to the shopping cart",
           "status": "passed",
-          "durationMs": 636,
+          "durationMs": 674,
+          "tags": [
+            "@checkout",
+            "@IB-20"
+          ]
+        },
+        {
+          "name": "The order cannot be confirmed until the terms and conditions are accepted",
+          "status": "passed",
+          "durationMs": 5535,
           "tags": [
             "@checkout",
             "@IB-20"
@@ -32,7 +41,7 @@
         {
           "name": "Guest checkout places an order",
           "status": "passed",
-          "durationMs": 5592,
+          "durationMs": 6068,
           "tags": [
             "@checkout",
             "@IB-20",
@@ -41,18 +50,9 @@
           ]
         },
         {
-          "name": "The order cannot be confirmed until the terms and conditions are accepted",
-          "status": "passed",
-          "durationMs": 5595,
-          "tags": [
-            "@checkout",
-            "@IB-20"
-          ]
-        },
-        {
           "name": "A logged-in customer reaches checkout without the account step",
           "status": "passed",
-          "durationMs": 2876,
+          "durationMs": 3017,
           "tags": [
             "@checkout",
             "@IB-20",
@@ -69,12 +69,12 @@
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 11140,
+      "durationMs": 11616,
       "scenarios": [
         {
           "name": "Login with valid credentials",
           "status": "passed",
-          "durationMs": 3549,
+          "durationMs": 3307,
           "tags": [
             "@login",
             "@IB-14",
@@ -84,7 +84,7 @@
         {
           "name": "Login is rejected for an unregistered e-mail",
           "status": "passed",
-          "durationMs": 785,
+          "durationMs": 1023,
           "tags": [
             "@login",
             "@IB-14"
@@ -93,7 +93,7 @@
         {
           "name": "Login is rejected for a wrong password",
           "status": "passed",
-          "durationMs": 3283,
+          "durationMs": 3480,
           "tags": [
             "@login",
             "@IB-14"
@@ -102,7 +102,7 @@
         {
           "name": "Logout from the account",
           "status": "passed",
-          "durationMs": 3523,
+          "durationMs": 3806,
           "tags": [
             "@login",
             "@IB-14"
@@ -118,12 +118,12 @@
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 10972,
+      "durationMs": 10169,
       "scenarios": [
         {
           "name": "Add a product to the comparison",
           "status": "passed",
-          "durationMs": 1908,
+          "durationMs": 1514,
           "tags": [
             "@compare",
             "@IB-19",
@@ -133,7 +133,7 @@
         {
           "name": "An empty comparison shows an empty message",
           "status": "passed",
-          "durationMs": 514,
+          "durationMs": 421,
           "tags": [
             "@compare",
             "@IB-19"
@@ -142,7 +142,7 @@
         {
           "name": "Compare two products side by side",
           "status": "passed",
-          "durationMs": 4445,
+          "durationMs": 3842,
           "tags": [
             "@compare",
             "@IB-19"
@@ -151,7 +151,7 @@
         {
           "name": "Remove a product from the comparison",
           "status": "passed",
-          "durationMs": 4105,
+          "durationMs": 4392,
           "tags": [
             "@compare",
             "@IB-19"
@@ -167,12 +167,12 @@
       "passed": 3,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 4957,
+      "durationMs": 5019,
       "scenarios": [
         {
           "name": "Product information is shown",
           "status": "passed",
-          "durationMs": 1827,
+          "durationMs": 1615,
           "tags": [
             "@product",
             "@IB-16",
@@ -180,18 +180,18 @@
           ]
         },
         {
-          "name": "Add a product to the cart with a chosen quantity",
+          "name": "Wish list and compare actions are available",
           "status": "passed",
-          "durationMs": 1647,
+          "durationMs": 1509,
           "tags": [
             "@product",
             "@IB-16"
           ]
         },
         {
-          "name": "Wish list and compare actions are available",
+          "name": "Add a product to the cart with a chosen quantity",
           "status": "passed",
-          "durationMs": 1483,
+          "durationMs": 1895,
           "tags": [
             "@product",
             "@IB-16"
@@ -207,22 +207,12 @@
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 5701,
+      "durationMs": 6350,
       "scenarios": [
-        {
-          "name": "Register a new account with valid details",
-          "status": "passed",
-          "durationMs": 1324,
-          "tags": [
-            "@registration",
-            "@IB-13",
-            "@smoke"
-          ]
-        },
         {
           "name": "Registration requires accepting the privacy policy",
           "status": "passed",
-          "durationMs": 1021,
+          "durationMs": 899,
           "tags": [
             "@registration",
             "@IB-13"
@@ -231,16 +221,26 @@
         {
           "name": "Mandatory registration fields are validated",
           "status": "passed",
-          "durationMs": 696,
+          "durationMs": 1038,
           "tags": [
             "@registration",
             "@IB-13"
           ]
         },
         {
+          "name": "Register a new account with valid details",
+          "status": "passed",
+          "durationMs": 1742,
+          "tags": [
+            "@registration",
+            "@IB-13",
+            "@smoke"
+          ]
+        },
+        {
           "name": "Registration is rejected for an e-mail that is already registered",
           "status": "passed",
-          "durationMs": 2660,
+          "durationMs": 2671,
           "tags": [
             "@registration",
             "@IB-13"
@@ -256,12 +256,12 @@
       "passed": 3,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 3367,
+      "durationMs": 3123,
       "scenarios": [
         {
           "name": "Search for an existing product",
           "status": "passed",
-          "durationMs": 964,
+          "durationMs": 854,
           "tags": [
             "@search",
             "@IB-15",
@@ -271,7 +271,7 @@
         {
           "name": "Search for a product that does not exist",
           "status": "passed",
-          "durationMs": 1089,
+          "durationMs": 976,
           "tags": [
             "@search",
             "@IB-15"
@@ -280,7 +280,7 @@
         {
           "name": "A partial keyword returns every matching product",
           "status": "passed",
-          "durationMs": 1314,
+          "durationMs": 1293,
           "tags": [
             "@search",
             "@IB-15"
@@ -296,12 +296,12 @@
       "passed": 4,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 7647,
+      "durationMs": 8474,
       "scenarios": [
         {
           "name": "An empty cart shows an empty message",
           "status": "passed",
-          "durationMs": 451,
+          "durationMs": 596,
           "tags": [
             "@cart",
             "@IB-17"
@@ -310,7 +310,7 @@
         {
           "name": "An added product appears in the cart",
           "status": "passed",
-          "durationMs": 2151,
+          "durationMs": 2437,
           "tags": [
             "@cart",
             "@IB-17",
@@ -320,7 +320,7 @@
         {
           "name": "Update the quantity of a product in the cart",
           "status": "passed",
-          "durationMs": 2575,
+          "durationMs": 2726,
           "tags": [
             "@cart",
             "@IB-17"
@@ -329,7 +329,7 @@
         {
           "name": "Remove a product from the cart",
           "status": "passed",
-          "durationMs": 2470,
+          "durationMs": 2715,
           "tags": [
             "@cart",
             "@IB-17"
@@ -345,12 +345,12 @@
       "passed": 3,
       "failed": 0,
       "skipped": 0,
-      "durationMs": 8116,
+      "durationMs": 8309,
       "scenarios": [
         {
           "name": "A guest is asked to log in before saving to the wish list",
           "status": "passed",
-          "durationMs": 1535,
+          "durationMs": 1660,
           "tags": [
             "@wishlist",
             "@IB-18"
@@ -359,7 +359,7 @@
         {
           "name": "Add a product to the wish list",
           "status": "passed",
-          "durationMs": 2940,
+          "durationMs": 2927,
           "tags": [
             "@wishlist",
             "@IB-18",
@@ -370,7 +370,7 @@
         {
           "name": "Remove a product from the wish list",
           "status": "passed",
-          "durationMs": 3641,
+          "durationMs": 3722,
           "tags": [
             "@wishlist",
             "@IB-18",
